@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.env
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.oracle_cache/
+data/
+.venv/
+venv/
+.DS_Store

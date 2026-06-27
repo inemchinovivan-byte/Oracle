@@ -1,0 +1,256 @@
+{
+  "started_at": 1782515565,
+  "finished_at": 1782515565,
+  "overall_status": "partial",
+  "summary": {
+    "overall_status": "partial",
+    "ok": 18,
+    "warnings": 13,
+    "failures": 0,
+    "total_checks": 31
+  },
+  "database": {
+    "total_matches": 0,
+    "eligible_for_training": 0,
+    "excluded_from_training": 0,
+    "target_min_matches": 10000,
+    "warnings": [
+      "База не достигла минимального целевого размера 10 000 матчей. Результаты предварительные."
+    ],
+    "top_exclusion_reasons": [],
+    "top_missing_fields": []
+  },
+  "checks": [
+    {
+      "area": "Каталог источников",
+      "name": "Все описания источников загружаются",
+      "status": "ok",
+      "details": "Источников в каталоге: 6.",
+      "next_action": ""
+    },
+    {
+      "area": "Хранилище ключей",
+      "name": "Локальные настройки доступны",
+      "status": "ok",
+      "details": "Файл настроек: /Users/ivannemcinov/Library/Application Support/Oracle Dota/source_credentials.json.",
+      "next_action": ""
+    },
+    {
+      "area": "Среда выполнения",
+      "name": "Корень приложения доступен",
+      "status": "ok",
+      "details": "Root: /Users/ivannemcinov/Documents/Оракул.",
+      "next_action": ""
+    },
+    {
+      "area": "Среда выполнения",
+      "name": "Можно записывать в data/pro_database",
+      "status": "ok",
+      "details": "Папка базы: /Users/ivannemcinov/Documents/Оракул/data/pro_database.",
+      "next_action": ""
+    },
+    {
+      "area": "Среда выполнения",
+      "name": "Пакет oracle_dota импортируется",
+      "status": "ok",
+      "details": "Python package oracle_dota доступен.",
+      "next_action": ""
+    },
+    {
+      "area": "macOS .app",
+      "name": "Бандл приложения найден",
+      "status": "ok",
+      "details": "Путь: /Users/ivannemcinov/Documents/Оракул/Oracle Dota.app.",
+      "next_action": ""
+    },
+    {
+      "area": "macOS .app",
+      "name": "В .app есть web_app.py",
+      "status": "ok",
+      "details": "Путь: /Users/ivannemcinov/Documents/Оракул/Oracle Dota.app/Contents/Resources/oracle_dota/web_app.py.",
+      "next_action": ""
+    },
+    {
+      "area": "macOS .app",
+      "name": "nested_app_detected",
+      "status": "ok",
+      "details": "nested_app_detected: False; active_app_root: /Users/ivannemcinov/Documents/Оракул/Oracle Dota.app; active_code_path: /Users/ivannemcinov/Documents/Оракул/Oracle Dota.app/Contents/Resources/oracle_dota/web_app.py; nested: []",
+      "next_action": ""
+    },
+    {
+      "area": "Прогноз",
+      "name": "Демо-прогноз считается",
+      "status": "ok",
+      "details": "Aurora Example: 0.542; Nova Example: 0.458.",
+      "next_action": ""
+    },
+    {
+      "area": "Прогноз",
+      "name": "Вероятности суммируются в 100%",
+      "status": "ok",
+      "details": "Сумма: 1.000000.",
+      "next_action": ""
+    },
+    {
+      "area": "Драфт",
+      "name": "Парсер драфта работает",
+      "status": "ok",
+      "details": "Строка драфта разбирается.",
+      "next_action": ""
+    },
+    {
+      "area": "Экспорт",
+      "name": "JSON-экспорт работает и скрывает секреты",
+      "status": "ok",
+      "details": "JSON report сформирован без секретов.",
+      "next_action": ""
+    },
+    {
+      "area": "Экспорт",
+      "name": "Markdown-экспорт работает",
+      "status": "ok",
+      "details": "Markdown report сформирован.",
+      "next_action": ""
+    },
+    {
+      "area": "AI",
+      "name": "AI-status не ломает программу",
+      "status": "ok",
+      "details": "API-ключ не указан. Основной прогноз работает, AI-анализ отключен.",
+      "next_action": ""
+    },
+    {
+      "area": "Источники данных",
+      "name": "opendota",
+      "status": "ok",
+      "details": "Статус: no_key_required. Дает: pro_match_discovery, match_details. Не хватает: market, confirmed_roles.",
+      "next_action": "OpenDota доступен как основной historical source."
+    },
+    {
+      "area": "Источники данных",
+      "name": "stratz",
+      "status": "warning",
+      "details": "Статус: connected_but_limited. Дает: roles, lanes. Не хватает: bulk_history. Ключ: ****5QeY.",
+      "next_action": "Используется для enrichment, если ключ сохранен."
+    },
+    {
+      "area": "Источники данных",
+      "name": "pandascore",
+      "status": "warning",
+      "details": "Статус: connected_but_limited. Дает: schedules, teams. Не хватает: historical_match_details. Ключ: ****Lf88.",
+      "next_action": "Не используется как historical training source."
+    },
+    {
+      "area": "Источники данных",
+      "name": "datdota",
+      "status": "warning",
+      "details": "DATDota не настроен. Источник пропущен. Основной сбор продолжится через OpenDota/STRATZ.",
+      "next_action": ""
+    },
+    {
+      "area": "Источники данных",
+      "name": "the_odds_api",
+      "status": "warning",
+      "details": "Статус: connected_but_limited. Дает: bookmaker_count. Не хватает: dota2_odds. Ключ: ****1048.",
+      "next_action": "Odds optional для historical training."
+    },
+    {
+      "area": "База матчей",
+      "name": "База не пустая",
+      "status": "warning",
+      "details": "Всего матчей: 0.",
+      "next_action": "Запустите обновление базы или тестовый сбор данных."
+    },
+    {
+      "area": "База матчей",
+      "name": "Минимальный размер для production",
+      "status": "warning",
+      "details": "Собрано 0 из 10000.",
+      "next_action": "Доберите минимум 10 000 pro-матчей, лучше 25 000+."
+    },
+    {
+      "area": "Обучающий датасет",
+      "name": "Доля пригодных матчей",
+      "status": "warning",
+      "details": "Пригодно: 0, исключено: 0, доля: 0.0%.",
+      "next_action": "Посмотрите причины исключений: обычно не хватает игроков, полного драфта, winner/start_time или ролей."
+    },
+    {
+      "area": "Полнота матчей",
+      "name": "Полный драфт",
+      "status": "warning",
+      "details": "0/0 (0.0%).",
+      "next_action": "Подключите источник picks/bans и повторите сбор details."
+    },
+    {
+      "area": "Полнота матчей",
+      "name": "10 игроков",
+      "status": "warning",
+      "details": "0/0 (0.0%).",
+      "next_action": "Нужны match details с полным списком игроков."
+    },
+    {
+      "area": "Роли и линии",
+      "name": "Подтвержденные роли",
+      "status": "warning",
+      "details": "0/0 (0.0%).",
+      "next_action": "Подключите STRATZ и/или повторите обогащение ролей."
+    },
+    {
+      "area": "Роли и линии",
+      "name": "Подтвержденные линии",
+      "status": "warning",
+      "details": "0/0 (0.0%).",
+      "next_action": "Нужны lane fields из STRATZ/OpenDota parsed data."
+    },
+    {
+      "area": "Рынок",
+      "name": "Матчи с коэффициентами",
+      "status": "warning",
+      "details": "0/0 (0.0%).",
+      "next_action": "Подключите odds provider или примите, что market baseline пока не участвует."
+    },
+    {
+      "area": "Integrity audit",
+      "name": "Аудит базы запускается",
+      "status": "ok",
+      "details": "Статус аудита: not_ready, балл: 41.",
+      "next_action": ""
+    },
+    {
+      "area": "Integrity audit",
+      "name": "Нет критических ошибок",
+      "status": "ok",
+      "details": "Критических ошибок нет.",
+      "next_action": ""
+    },
+    {
+      "area": "Согласованность источников",
+      "name": "Конфликты источников контролируются",
+      "status": "ok",
+      "details": "Конфликтов источников не найдено.",
+      "next_action": ""
+    },
+    {
+      "area": "Тестовый сбор",
+      "name": "Есть последний результат тестового сбора",
+      "status": "warning",
+      "details": "Тестовый сбор еще не запускался.",
+      "next_action": "Нажмите «Проверить сбор данных», чтобы получить свежий controlled test."
+    }
+  ],
+  "next_actions": [
+    "Главный лимит production-прогноза: база меньше 10 000 матчей.",
+    "Используется для enrichment, если ключ сохранен.",
+    "Не используется как historical training source.",
+    "Odds optional для historical training.",
+    "Запустите обновление базы или тестовый сбор данных.",
+    "Доберите минимум 10 000 pro-матчей, лучше 25 000+.",
+    "Посмотрите причины исключений: обычно не хватает игроков, полного драфта, winner/start_time или ролей.",
+    "Подключите источник picks/bans и повторите сбор details.",
+    "Нужны match details с полным списком игроков.",
+    "Подключите STRATZ и/или повторите обогащение ролей.",
+    "Нужны lane fields из STRATZ/OpenDota parsed data.",
+    "Подключите odds provider или примите, что market baseline пока не участвует."
+  ]
+}

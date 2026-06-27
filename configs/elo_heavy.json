@@ -1,0 +1,12 @@
+{
+  "label": "elo_heavy",
+  "weights": {
+    "team_strength": 0.28,
+    "recent_form": 0.20,
+    "momentum": 0.08,
+    "side": 0.08,
+    "experience": 0.04,
+    "closing_speed": 0.08,
+    "head_to_head": 0.06
+  }
+}

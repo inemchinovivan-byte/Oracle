@@ -1,0 +1,462 @@
+{
+  "app_version": "OracleDota/0.1",
+  "source_statuses": [
+    {
+      "source_id": "opendota",
+      "status": "no_key_required",
+      "checked_at": 0,
+      "latency_ms": 0,
+      "capabilities_available": [
+        "pro_match_discovery",
+        "match_details"
+      ],
+      "capabilities_missing": [
+        "market",
+        "confirmed_roles"
+      ],
+      "error_code": null,
+      "error_message_ru": null,
+      "raw_error_sanitized": null,
+      "next_action_ru": "OpenDota доступен как основной historical source.",
+      "key_mask": null,
+      "rate_limit_info": null
+    },
+    {
+      "source_id": "stratz",
+      "status": "connected_but_limited",
+      "checked_at": 0,
+      "latency_ms": 0,
+      "capabilities_available": [
+        "roles",
+        "lanes"
+      ],
+      "capabilities_missing": [
+        "bulk_history"
+      ],
+      "error_code": null,
+      "error_message_ru": null,
+      "raw_error_sanitized": null,
+      "next_action_ru": "Используется для enrichment, если ключ сохранен.",
+      "key_mask": "****5QeY",
+      "rate_limit_info": null
+    },
+    {
+      "source_id": "pandascore",
+      "status": "connected_but_limited",
+      "checked_at": 0,
+      "latency_ms": 0,
+      "capabilities_available": [
+        "schedules",
+        "teams"
+      ],
+      "capabilities_missing": [
+        "historical_match_details"
+      ],
+      "error_code": null,
+      "error_message_ru": null,
+      "raw_error_sanitized": null,
+      "next_action_ru": "Не используется как historical training source.",
+      "key_mask": "****Lf88",
+      "rate_limit_info": null
+    },
+    {
+      "source_id": "datdota",
+      "status": "unavailable",
+      "checked_at": 0,
+      "latency_ms": 0,
+      "capabilities_available": [],
+      "capabilities_missing": [
+        "patch_meta"
+      ],
+      "error_code": null,
+      "error_message_ru": null,
+      "raw_error_sanitized": null,
+      "next_action_ru": "Optional source пропущен без поломки historical dataset.",
+      "key_mask": null,
+      "rate_limit_info": null
+    },
+    {
+      "source_id": "the_odds_api",
+      "status": "connected_but_limited",
+      "checked_at": 0,
+      "latency_ms": 0,
+      "capabilities_available": [
+        "bookmaker_count"
+      ],
+      "capabilities_missing": [
+        "dota2_odds"
+      ],
+      "error_code": null,
+      "error_message_ru": null,
+      "raw_error_sanitized": null,
+      "next_action_ru": "Odds optional для historical training.",
+      "key_mask": "****1048",
+      "rate_limit_info": null
+    }
+  ],
+  "key_masks": {
+    "opendota": "****6f94",
+    "stratz": "****5QeY",
+    "datdota": null,
+    "pandascore": "****Lf88",
+    "valve_steam": "****24B7",
+    "the_odds_api": "****1048"
+  },
+  "database_status": {
+    "total_matches": 0,
+    "target_min_matches": 10000,
+    "target_ideal_matches": 25000,
+    "eligible_for_training": 0,
+    "excluded_from_training": 0,
+    "data_version": "pro-db-v1",
+    "last_updated": null,
+    "score": 65,
+    "warnings": [
+      "База не достигла минимального целевого размера 10 000 матчей. Результаты предварительные."
+    ],
+    "top_validation_errors": [],
+    "top_validation_warnings": [],
+    "connected_sources": [
+      "opendota",
+      "stratz",
+      "pandascore"
+    ],
+    "not_configured_sources": [],
+    "source_statuses": [
+      {
+        "name": "opendota",
+        "configured": true,
+        "available": true,
+        "missing_capabilities": [
+          "подтвержденные роли и линии",
+          "рынок",
+          "официальные составы"
+        ],
+        "last_error": null
+      },
+      {
+        "name": "stratz",
+        "configured": true,
+        "available": true,
+        "missing_capabilities": [],
+        "last_error": null
+      },
+      {
+        "name": "pandascore",
+        "configured": true,
+        "available": true,
+        "missing_capabilities": [],
+        "last_error": null
+      }
+    ],
+    "valid_training_matches": 0,
+    "rejected_matches": 0,
+    "source_health": [
+      {
+        "source_id": "opendota",
+        "status": "no_key_required",
+        "checked_at": 0,
+        "latency_ms": 0,
+        "capabilities_available": [
+          "pro_match_discovery",
+          "match_details"
+        ],
+        "capabilities_missing": [
+          "market",
+          "confirmed_roles"
+        ],
+        "error_code": null,
+        "error_message_ru": null,
+        "raw_error_sanitized": null,
+        "next_action_ru": "OpenDota доступен как основной historical source.",
+        "key_mask": null,
+        "rate_limit_info": null
+      },
+      {
+        "source_id": "stratz",
+        "status": "connected_but_limited",
+        "checked_at": 0,
+        "latency_ms": 0,
+        "capabilities_available": [
+          "roles",
+          "lanes"
+        ],
+        "capabilities_missing": [
+          "bulk_history"
+        ],
+        "error_code": null,
+        "error_message_ru": null,
+        "raw_error_sanitized": null,
+        "next_action_ru": "Используется для enrichment, если ключ сохранен.",
+        "key_mask": "****5QeY",
+        "rate_limit_info": null
+      },
+      {
+        "source_id": "pandascore",
+        "status": "connected_but_limited",
+        "checked_at": 0,
+        "latency_ms": 0,
+        "capabilities_available": [
+          "schedules",
+          "teams"
+        ],
+        "capabilities_missing": [
+          "historical_match_details"
+        ],
+        "error_code": null,
+        "error_message_ru": null,
+        "raw_error_sanitized": null,
+        "next_action_ru": "Не используется как historical training source.",
+        "key_mask": "****Lf88",
+        "rate_limit_info": null
+      },
+      {
+        "source_id": "datdota",
+        "status": "unavailable",
+        "checked_at": 0,
+        "latency_ms": 0,
+        "capabilities_available": [],
+        "capabilities_missing": [
+          "patch_meta"
+        ],
+        "error_code": null,
+        "error_message_ru": null,
+        "raw_error_sanitized": null,
+        "next_action_ru": "Optional source пропущен без поломки historical dataset.",
+        "key_mask": null,
+        "rate_limit_info": null
+      },
+      {
+        "source_id": "the_odds_api",
+        "status": "connected_but_limited",
+        "checked_at": 0,
+        "latency_ms": 0,
+        "capabilities_available": [
+          "bookmaker_count"
+        ],
+        "capabilities_missing": [
+          "dota2_odds"
+        ],
+        "error_code": null,
+        "error_message_ru": null,
+        "raw_error_sanitized": null,
+        "next_action_ru": "Odds optional для historical training.",
+        "key_mask": "****1048",
+        "rate_limit_info": null
+      }
+    ],
+    "connection_readiness": {
+      "connection_readiness": "not_ready",
+      "database_ready": false,
+      "target_min": 10000,
+      "total_matches": 0,
+      "eligible_for_training": 0,
+      "blockers": [
+        "Собрано 0 матчей из минимальной цели 10000."
+      ],
+      "warnings": [
+        "База не достигла минимального целевого размера 10 000 матчей. Результаты предварительные.",
+        "Часть источников не подключена или недоступна: datdota"
+      ],
+      "next_actions": [
+        "Доберите базу минимум до 10 000 pro-матчей, лучше до 25 000+.",
+        "Подключите источники: datdota.",
+        "Запустите «Проверить сбор данных» и посмотрите причину остановки."
+      ]
+    },
+    "database_integrity_status": {
+      "audit_id": "01bdec9e-cf1c-40c6-8436-c68290a2381f",
+      "created_at": 1782515565,
+      "database_version": "pro-db-v1",
+      "total_score": 41,
+      "status": "not_ready",
+      "checks": {
+        "size": {
+          "total_matches": 0,
+          "target_matches": 10000,
+          "progress_to_target": 0.0
+        },
+        "uniqueness": {
+          "duplicate_match_ids": 0,
+          "duplicate_draft_hashes": 0,
+          "duplicate_same_teams_same_time": 0
+        },
+        "completeness": {
+          "matches_with_full_draft": 0,
+          "matches_with_players": 0,
+          "matches_with_confirmed_roles": 0,
+          "matches_with_confirmed_lanes": 0,
+          "matches_with_patch": 0,
+          "matches_with_tournament": 0,
+          "matches_with_market": 0
+        },
+        "correctness": {
+          "winner_invalid": 0,
+          "not_exactly_two_teams": 0,
+          "unexpected_player_count": 0,
+          "impossible_hero_duplicates": 0,
+          "duration_not_positive": 0,
+          "start_time_invalid": 0,
+          "patch_invalid": 0
+        },
+        "training": {
+          "eligible_for_training": 0,
+          "not_eligible_for_training": 0,
+          "exclusion_reasons": {}
+        },
+        "validation": {
+          "valid_for_training": 0,
+          "rejected_by_validation": 0,
+          "top_critical_errors": [],
+          "top_warnings": []
+        },
+        "roles_and_lanes": {
+          "confirmed_roles_count": 0,
+          "role_conflict_count": 0,
+          "manual_confirmations_count": 0,
+          "lane_usable_count": 0
+        },
+        "heroes": {
+          "hero_stats_coverage": 0,
+          "synergy_sufficient_pairs": 0,
+          "synergy_insufficient_pairs": 0,
+          "counters_sufficient_pairs": 0,
+          "counters_insufficient_pairs": 0
+        },
+        "market": {
+          "matches_with_market": 0,
+          "bookmaker_coverage": 0,
+          "stale_odds": 0,
+          "no_vig_probability_valid": 0,
+          "required_for_historical_training": false
+        },
+        "readiness": {
+          "historical_training_data": "not_ready",
+          "live_prediction": "partial",
+          "market": "missing_optional"
+        }
+      },
+      "critical_errors": [],
+      "warnings": [
+        "Собрано 0 матчей из минимальной цели 10000."
+      ],
+      "next_actions": [
+        "Доберите минимум 10 000 pro-матчей, затем повторите аудит."
+      ],
+      "downloadable_report_path": null,
+      "backtest_readiness": {
+        "enough_matches_for_backtest": false,
+        "enough_matches_for_training": false,
+        "enough_current_patch_matches": false,
+        "status": "not_ready"
+      }
+    },
+    "last_test_collection_result": null,
+    "next_recommended_action": "Доберите базу минимум до 10 000 pro-матчей, лучше до 25 000+."
+  },
+  "integrity_audit": {
+    "audit_id": "01bdec9e-cf1c-40c6-8436-c68290a2381f",
+    "created_at": 1782515565,
+    "database_version": "pro-db-v1",
+    "total_score": 41,
+    "status": "not_ready",
+    "checks": {
+      "size": {
+        "total_matches": 0,
+        "target_matches": 10000,
+        "progress_to_target": 0.0
+      },
+      "uniqueness": {
+        "duplicate_match_ids": 0,
+        "duplicate_draft_hashes": 0,
+        "duplicate_same_teams_same_time": 0
+      },
+      "completeness": {
+        "matches_with_full_draft": 0,
+        "matches_with_players": 0,
+        "matches_with_confirmed_roles": 0,
+        "matches_with_confirmed_lanes": 0,
+        "matches_with_patch": 0,
+        "matches_with_tournament": 0,
+        "matches_with_market": 0
+      },
+      "correctness": {
+        "winner_invalid": 0,
+        "not_exactly_two_teams": 0,
+        "unexpected_player_count": 0,
+        "impossible_hero_duplicates": 0,
+        "duration_not_positive": 0,
+        "start_time_invalid": 0,
+        "patch_invalid": 0
+      },
+      "training": {
+        "eligible_for_training": 0,
+        "not_eligible_for_training": 0,
+        "exclusion_reasons": {}
+      },
+      "validation": {
+        "valid_for_training": 0,
+        "rejected_by_validation": 0,
+        "top_critical_errors": [],
+        "top_warnings": []
+      },
+      "roles_and_lanes": {
+        "confirmed_roles_count": 0,
+        "role_conflict_count": 0,
+        "manual_confirmations_count": 0,
+        "lane_usable_count": 0
+      },
+      "heroes": {
+        "hero_stats_coverage": 0,
+        "synergy_sufficient_pairs": 0,
+        "synergy_insufficient_pairs": 0,
+        "counters_sufficient_pairs": 0,
+        "counters_insufficient_pairs": 0
+      },
+      "market": {
+        "matches_with_market": 0,
+        "bookmaker_coverage": 0,
+        "stale_odds": 0,
+        "no_vig_probability_valid": 0,
+        "required_for_historical_training": false
+      },
+      "readiness": {
+        "historical_training_data": "not_ready",
+        "live_prediction": "partial",
+        "market": "missing_optional"
+      }
+    },
+    "critical_errors": [],
+    "warnings": [
+      "Собрано 0 матчей из минимальной цели 10000."
+    ],
+    "next_actions": [
+      "Доберите минимум 10 000 pro-матчей, затем повторите аудит."
+    ],
+    "downloadable_report_path": null,
+    "backtest_readiness": {
+      "enough_matches_for_backtest": false,
+      "enough_matches_for_training": false,
+      "enough_current_patch_matches": false,
+      "status": "not_ready"
+    }
+  },
+  "source_agreement": {
+    "created_at": 1782515565,
+    "matches_checked": 0,
+    "conflicts_count": 0,
+    "conflicts": [],
+    "summary": "Конфликтов источников не найдено."
+  },
+  "backtest_readiness": {
+    "enough_matches_for_backtest": false,
+    "enough_matches_for_training": false,
+    "enough_current_patch_matches": false,
+    "status": "not_ready"
+  },
+  "next_actions": [
+    "Доберите базу минимум до 10 000 pro-матчей, лучше до 25 000+.",
+    "Подключите источники: datdota.",
+    "Запустите «Проверить сбор данных» и посмотрите причину остановки."
+  ]
+}

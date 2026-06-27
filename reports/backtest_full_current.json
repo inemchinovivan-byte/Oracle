@@ -1,0 +1,43 @@
+{
+  "created_at": 1782563206,
+  "elapsed_sec": 45.43,
+  "matches_loaded": 24216,
+  "facts": 24216,
+  "feature_rows": 24216,
+  "feature_keys": [
+    "elo_diff",
+    "form_diff",
+    "hero_wr_diff",
+    "player_wr_diff"
+  ],
+  "feature_non_zero_coverage": {
+    "elo_diff": 0.9838123554674595,
+    "form_diff": 0.8342831185992732,
+    "hero_wr_diff": 0.9997522299306244,
+    "player_wr_diff": 0.9648992401717873
+  },
+  "model_version": "oracle-logistic-v2",
+  "training_rows": 18162,
+  "metrics": {
+    "test_rows": 6054,
+    "test_accuracy": 0.5698711595639246,
+    "test_log_loss": 0.6733703275920468,
+    "test_brier": 0.24040988228974342,
+    "test_calibration_error": 0.0183163407298158,
+    "elo_only_log_loss": 0.6783563049620749,
+    "elo_only_accuracy": 0.5632639577139081,
+    "base_rate_radiant": 0.5300627684175752
+  },
+  "coefficients": {
+    "elo_diff": 0.5342028144763543,
+    "form_diff": 0.27906582537387437,
+    "hero_wr_diff": 0.0820396566249283,
+    "player_wr_diff": 0.6220841392415725
+  },
+  "feature_importance": {
+    "elo_diff": 0.5342028144763543,
+    "form_diff": 0.27906582537387437,
+    "hero_wr_diff": 0.0820396566249283,
+    "player_wr_diff": 0.6220841392415725
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "label": "form_heavy",
+  "weights": {
+    "team_strength": 0.14,
+    "recent_form": 0.34,
+    "momentum": 0.14,
+    "side": 0.08,
+    "experience": 0.05,
+    "closing_speed": 0.10,
+    "head_to_head": 0.08
+  }
+}

@@ -1,0 +1,59 @@
+#!/bin/zsh
+set -u
+
+LOG_DIR="$HOME/Library/Logs/Oracle Dota"
+/bin/mkdir -p "$LOG_DIR"
+LOG_FILE="$LOG_DIR/oracle-dota-app.log"
+{
+  echo "==== $(date) ===="
+  echo "argv0=$0"
+  echo "PATH=$PATH"
+} >> "$LOG_FILE"
+
+fail() {
+  echo "ERROR: $1" >> "$LOG_FILE"
+  /usr/bin/osascript -e "display alert \"Oracle Dota\" message \"$1 Подробности: $LOG_FILE\"" >/dev/null 2>&1
+  exit 1
+}
+
+SCRIPT_DIR="$(cd "$(/usr/bin/dirname "$0")" && /bin/pwd -P)"
+CONTENTS_DIR="$(cd "$SCRIPT_DIR/.." && /bin/pwd -P)"
+APP_DIR="$(cd "$CONTENTS_DIR/.." && /bin/pwd -P)"
+PROJECT_ROOT="$(cd "$APP_DIR/.." && /bin/pwd -P)"
+RESOURCE_ROOT="$APP_DIR/Contents/Resources"
+
+echo "project=$PROJECT_ROOT" >> "$LOG_FILE"
+echo "resources=$RESOURCE_ROOT" >> "$LOG_FILE"
+
+# Если .app лежит внутри проекта — запускаем ЖИВОЙ код и данные проекта
+# (новый UI, обученная модель, собранная база). Иначе — встроенную копию.
+if [ -f "$PROJECT_ROOT/run_oracle_dota.py" ]; then
+  RUN_ROOT="$PROJECT_ROOT"
+else
+  RUN_ROOT="$RESOURCE_ROOT"
+fi
+echo "run_root=$RUN_ROOT" >> "$LOG_FILE"
+cd "$RUN_ROOT" || fail "Не удалось открыть код приложения."
+
+export PYTHONPATH="$RUN_ROOT"
+export ORACLE_DOTA_ROOT="$RUN_ROOT"
+if [ -x /opt/homebrew/bin/python3 ]; then
+  PYTHON_BIN="/opt/homebrew/bin/python3"
+elif [ -x /usr/local/bin/python3 ]; then
+  PYTHON_BIN="/usr/local/bin/python3"
+elif [ -x /usr/bin/python3 ]; then
+  PYTHON_BIN="/usr/bin/python3"
+elif command -v python3 >/dev/null 2>&1; then
+  PYTHON_BIN="$(command -v python3)"
+else
+  fail "Python 3 не найден."
+fi
+
+echo "python=$PYTHON_BIN" >> "$LOG_FILE"
+"$PYTHON_BIN" "$RUN_ROOT/run_oracle_dota.py" >> "$LOG_FILE" 2>&1
+STATUS=$?
+if [ "$STATUS" -eq 0 ]; then
+  echo "Oracle Dota stopped normally." >> "$LOG_FILE"
+  exit 0
+fi
+fail "Приложение завершилось с кодом $STATUS."

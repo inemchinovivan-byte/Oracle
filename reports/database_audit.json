@@ -1,0 +1,87 @@
+{
+  "audit_id": "87ce3cf9-2a06-4b84-a638-1bf74b4baae7",
+  "created_at": 1782515565,
+  "database_version": "pro-db-v1",
+  "total_score": 41,
+  "status": "not_ready",
+  "checks": {
+    "size": {
+      "total_matches": 0,
+      "target_matches": 10000,
+      "progress_to_target": 0.0
+    },
+    "uniqueness": {
+      "duplicate_match_ids": 0,
+      "duplicate_draft_hashes": 0,
+      "duplicate_same_teams_same_time": 0
+    },
+    "completeness": {
+      "matches_with_full_draft": 0,
+      "matches_with_players": 0,
+      "matches_with_confirmed_roles": 0,
+      "matches_with_confirmed_lanes": 0,
+      "matches_with_patch": 0,
+      "matches_with_tournament": 0,
+      "matches_with_market": 0
+    },
+    "correctness": {
+      "winner_invalid": 0,
+      "not_exactly_two_teams": 0,
+      "unexpected_player_count": 0,
+      "impossible_hero_duplicates": 0,
+      "duration_not_positive": 0,
+      "start_time_invalid": 0,
+      "patch_invalid": 0
+    },
+    "training": {
+      "eligible_for_training": 0,
+      "not_eligible_for_training": 0,
+      "exclusion_reasons": {}
+    },
+    "validation": {
+      "valid_for_training": 0,
+      "rejected_by_validation": 0,
+      "top_critical_errors": [],
+      "top_warnings": []
+    },
+    "roles_and_lanes": {
+      "confirmed_roles_count": 0,
+      "role_conflict_count": 0,
+      "manual_confirmations_count": 0,
+      "lane_usable_count": 0
+    },
+    "heroes": {
+      "hero_stats_coverage": 0,
+      "synergy_sufficient_pairs": 0,
+      "synergy_insufficient_pairs": 0,
+      "counters_sufficient_pairs": 0,
+      "counters_insufficient_pairs": 0
+    },
+    "market": {
+      "matches_with_market": 0,
+      "bookmaker_coverage": 0,
+      "stale_odds": 0,
+      "no_vig_probability_valid": 0,
+      "required_for_historical_training": false
+    },
+    "readiness": {
+      "historical_training_data": "not_ready",
+      "live_prediction": "partial",
+      "market": "missing_optional"
+    }
+  },
+  "critical_errors": [],
+  "warnings": [
+    "Собрано 0 матчей из минимальной цели 10000."
+  ],
+  "next_actions": [
+    "Доберите минимум 10 000 pro-матчей, затем повторите аудит."
+  ],
+  "downloadable_report_path": null,
+  "backtest_readiness": {
+    "enough_matches_for_backtest": false,
+    "enough_matches_for_training": false,
+    "enough_current_patch_matches": false,
+    "status": "not_ready"
+  }
+}

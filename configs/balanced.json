@@ -1,0 +1,12 @@
+{
+  "label": "balanced",
+  "weights": {
+    "team_strength": 0.20,
+    "recent_form": 0.24,
+    "momentum": 0.10,
+    "side": 0.08,
+    "experience": 0.05,
+    "closing_speed": 0.09,
+    "head_to_head": 0.08
+  }
+}

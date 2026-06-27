@@ -1,0 +1,23 @@
+[project]
+name = "oracle-dota"
+version = "0.1.0"
+description = "Explainable Dota 2 match prediction app, diagnostics, and Telegram bot."
+requires-python = ">=3.11"
+readme = "README.md"
+dependencies = []
+
+[project.scripts]
+oracle-dota = "oracle_dota.cli:main"
+oracle-dota-bot = "oracle_dota.telegram_bot:main"
+
+[tool.oracle-dota]
+runtime_data_dir = "data"
+reports_dir = "reports"
+macos_app = "Oracle Dota.app"
+
+[tool.unittest]
+start-directory = "tests"
+
+[tool.ruff]
+line-length = 140
+target-version = "py311"
